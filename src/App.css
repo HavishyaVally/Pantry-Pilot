@@ -1,0 +1,81 @@
+
+/* Header */
+header {
+    /*bg-white*/
+    padding: 1rem; /* tailwind : p-4 */
+    display: flex; /* flex */
+    align-items: center; /* items-center*/
+    justify-content: center; /*justify-center*/
+    gap: 1rem; /*gap-4*/
+
+}
+header h1 {
+    cursor: pointer;
+    font-weight: 500; /*font-medium*/
+    font-size: 2rem; /*text-[2rem]*/
+}
+header img {
+    width: 43px; /*w-[43px]*/
+    height: 52px; /* h-[52px] */
+}
+
+/*Main Body*/
+
+main {
+    flex: 1;
+    /*border: 1px solid black;*/
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    width: min(100%, 1024px);
+    margin: 0 auto;
+}
+
+/* Form */
+form {
+    /*border: 1px solid red;*/
+    justify-self: center;
+    /*flex: 1;*/
+
+}
+input {
+   align-self: center;
+}
+form button {
+    background-color: #141413;
+    color: #FAFAF8;
+    width: 183px;
+    align-self: center;
+    cursor: pointer;
+}
+#ingredient-list-section {
+
+}
+.ingredient-list {
+    padding: 1rem;
+    list-style-type: disc;
+}
+
+.recipe-cta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.15rem;
+    background-color: #F0EFEB;
+
+}
+.recipe-cta button {
+    cursor: pointer;
+    height: 100%;
+}
+
+.suggested-recipe-container {
+    color: #475467;
+    line-height: 28px;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+.suggested-recipe-container ul li, .suggested-recipe-container ol li {
+    margin-bottom: 8px;
+}

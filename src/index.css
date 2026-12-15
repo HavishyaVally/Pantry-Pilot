@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "tailwindcss-motion";
+@layer base {
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+  }
+}
+
+html, body , #root {
+  min-height: 100%
+}
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+body {
+  background-color: #FAFAF8;
+  font-family: "Inter", sans-serif;
+  line-height: 1.4;
+}
