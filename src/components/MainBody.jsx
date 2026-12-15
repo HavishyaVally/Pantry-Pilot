@@ -23,7 +23,7 @@ export default function MainBody() {
 
     }
     return (
-        <main className="flex flex-col shadow-sm pt-36 px-[2.15rem] pb-16 ">
+        <main className="flex flex-col pt-36 px-[2.15rem] pb-16 ">
             <FormEl ingredients={ingredients} handleSubmit={handleSubmit}/>
             {ingredients.length>0 &&
                 <>
